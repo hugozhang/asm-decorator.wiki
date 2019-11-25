@@ -14,9 +14,10 @@
             `---[min=10.139ms,max=14.188ms,total=24.327ms,count=2] com.juma.tgm.tools.service.impl.AuthCommonServiceImpl.loadBusinessArea
 
 ### 缓存功能应用
-> @Cache(group = "aa",key = "u.a",expire = 1,timeUnit = TimeUnit.HOURS)
+@Cache(group = "aa",key = "u.a",expire = 1,timeUnit = TimeUnit.HOURS)
     public User get(User u)  {
         User user = new User();
         user.getA();
         return user;
     }
+***
